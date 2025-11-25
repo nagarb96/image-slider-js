@@ -4,7 +4,6 @@ A simple and clean image slider built using JavaScript to practice DOM manipulat
 This project includes manual Previous/Next navigation as well as automatic sliding every 3 seconds.
 
 ## 🔗 Live Demo
-(Replace after deployment)
 https://nagarb96.github.io/image-slider-js/
 
 ## 🛠 Tech Stack
